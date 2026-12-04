@@ -4,7 +4,7 @@ Dubai · [LinkedIn](https://www.linkedin.com/in/anthonymalon) · anthony@malonad
 
 10 years in product management for Stellantis, BNP Paribas Personal Finance, RATP, EDF and AG2R La Mondiale. Today I also build working prototypes myself with AI coding agents, so a team can click through an idea before anyone writes a ticket.
 
-**The fastest way to see how I work: try the demos below.** They all run in the browser, with no sign-up, and use sample data.
+**The fastest way to see how I work: try the demos below.** They run in the browser, with no sign-up, and use sample data (WeStay Desk is shown in a live walkthrough).
 
 ## Try the live demos
 
@@ -12,6 +12,7 @@ Dubai · [LinkedIn](https://www.linkedin.com/in/anthonymalon) · anthony@malonad
 |---|---|---|
 | **24/7 voice assistant for a car dealership** | Click "Talk to us 24/7" and ask, out loud, about models, prices, finance or trade-in, in English or Arabic. Then book a test drive. | [Nissan Dubai concept](https://car-dealership-omega-sandy.vercel.app/nissan-dubai) · [Lexus UAE concept](https://car-dealership-omega-sandy.vercel.app/lexus-uae) |
 | **Liwan Desk: WhatsApp assistant for a clinic** | Send messages as a patient and watch the assistant answer prices, hours and bookings, or hand the message to the receptionist with the reason. The demo uses sample replies, with no live AI. | [Open the demo](https://liwan-dental-demo.vercel.app) · [Code](https://github.com/Anthomalone/liwan-desk) |
+| **WeStay Desk: lead capture for a luxury concierge** | Send a jet, yacht or chauffeur enquiry from the web form or WhatsApp, see it scored and checked on the team desk, then approve the drafted quote. | [Walkthrough on request](https://www.linkedin.com/in/anthonymalon) |
 | **Rounds: licence renewal app** | Walk through a healthcare professional's licence and training renewal, step by step. | [Open the demo](https://license-renewal-demo.vercel.app) |
 
 *All demos are independent concepts I built. They are not official websites of the brands named.*
