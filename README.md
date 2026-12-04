@@ -32,20 +32,27 @@ Dubai · [LinkedIn](https://www.linkedin.com/in/anthonymalon) · anthony@malonad
 - **Product decisions:** prices and opening hours live in code, not in the prompt. Words like "pain" or "bleeding" always go to a person. Every step and its cost is shown, so the clinic can see what the assistant did.
 - **Outcome:** working concept with made-up data. No results claimed.
 
-### 3. Voyages-AI: lead qualification for travel advisors
+### 3. WeStay Desk: CRM automation that captures and qualifies luxury travel leads
+*Working concept · Next.js, TypeScript, Claude API, WhatsApp via 360dialog (test mode) · an independent concept, not affiliated with WeStay*
+- **Problem:** a luxury concierge (private jets, helicopters, yachts, chauffeurs) receives enquiries through a generic "Enquire now" form with no trip details. Every lead starts with a back-and-forth to collect dates, numbers and places, and the team can't see which leads to answer first.
+- **What it does:** captures each enquiry from a structured web form or WhatsApp, reads it with AI, checks it against 11 business rules in code, scores the lead from 1 to 10 with the reasons, and alerts the team on WhatsApp for hot leads and emergencies. It drafts a quote priced from the rate card, which the team approves before anything with a price reaches the guest.
+- **Product decisions:** the AI reads and writes the wording, but code decides every status, score and price. Automatic guest replies are approved templates, and the price lines are rendered by code so no amount can be invented. Each quote needs an approval, and is sent once only. Emergencies and complaints always reach a person, and are never treated as duplicates. The team signs in, and every action is logged without guest message text. It was built in two parallel lanes (design and functionality), with three rounds of review by a second AI model.
+- **Outcome:** working concept with made-up data. On 40 sample enquiries it gave the expected result 40 times out of 40, sent no quote without an approval, and cost USD 0.0002 in AI per enquiry. No results claimed with real clients. The code is private; I'm happy to walk through it live.
+
+### 4. Voyages-AI: lead qualification for travel advisors
 *Live service · [voyages-ai.com](https://voyages-ai.com)*
 - **Problem:** independent travel advisors lose time on enquiries that never turn into trips.
 - **What it does:** qualifies and follows up travel leads with AI, so advisors spend their time on travellers ready to book.
 - **Outcome:** taken from pilot to a first paying client.
 
-### 4. Island travel enquiry site
+### 5. Island travel enquiry site
 *In build · Next.js, Supabase, Resend, Cloudflare Turnstile, Vercel*
 - **Problem:** travellers want meaningful island trips, but planning and trusting options takes time.
 - **Users:** travellers (no account needed) and agency staff.
 - **Product decisions:** 11 stories in version 1, 9 deliberately left for later (AI companion, map, mobile app, French). Up to three recommendations, each with a "why it fits" line and an "indicative only" note. Protection against double submissions. Staff sign in by email link, from an approved list only, and follow each enquiry through a status pipeline.
 - **Outcome:** not live yet. The code is private; I'm happy to walk through it live.
 
-### 5. Tutor booking app: a paid year-long programme
+### 6. Tutor booking app: a paid year-long programme
 *In build · Next.js, Supabase, Stripe (test mode), Resend, Vercel*
 - **Problem:** booking a tutor means back-and-forth messages to find a time, then a separate payment.
 - **Product decisions:** one product (52 weekly lessons with one tutor) at one price, instant confirmation, a refund rule agreed before building, no double-booking, and times shown in each person's time zone.
