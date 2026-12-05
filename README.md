@@ -13,6 +13,7 @@ Dubai · [LinkedIn](https://www.linkedin.com/in/anthonymalon) · anthony@malonad
 | **24/7 voice assistant for a car dealership** | Click "Talk to us 24/7" and ask, out loud, about models, prices, finance or trade-in, in English or Arabic. Then book a test drive. | [Nissan Dubai concept](https://car-dealership-omega-sandy.vercel.app/nissan-dubai) · [Lexus UAE concept](https://car-dealership-omega-sandy.vercel.app/lexus-uae) |
 | **Liwan Desk: WhatsApp assistant for a clinic** | Send messages as a patient and watch the assistant answer prices, hours and bookings, or hand the message to the receptionist with the reason. The demo uses sample replies, with no live AI. | [Open the demo](https://liwan-dental-demo.vercel.app) · [Code](https://github.com/Anthomalone/liwan-desk) |
 | **WeStay Desk: lead capture for a luxury concierge** | Send a jet, yacht or chauffeur enquiry from the web form or WhatsApp, see it scored and checked on the team desk, then approve the drafted quote. | [Walkthrough on request](https://www.linkedin.com/in/anthonymalon) |
+| **Tamra CEO Dashboard with an AI question bar** | See a trading company's sales funnel, revenue, on-time delivery and cash on one page, then ask questions in plain English, such as "Which customers owe us the most?". Fictional company, course data. | [Open the demo](https://claude.ai/artifact/AjuUGj977XU9DDC6okLopc) |
 | **Rounds: licence renewal app** | Walk through a healthcare professional's licence and training renewal, step by step. | [Open the demo](https://license-renewal-demo.vercel.app) |
 
 *All demos are independent concepts I built. They are not official websites of the brands named.*
@@ -40,20 +41,27 @@ Dubai · [LinkedIn](https://www.linkedin.com/in/anthonymalon) · anthony@malonad
 - **Product decisions:** the AI reads and writes the wording, but code decides every status, score and price. Automatic guest replies are approved templates, and the price lines are rendered by code so no amount can be invented. Each quote needs an approval, and is sent once only. Emergencies and complaints always reach a person, and are never treated as duplicates. The team signs in, and every action is logged without guest message text. It was built in two parallel lanes (design and functionality), with three rounds of review by a second AI model.
 - **Outcome:** working concept with made-up data. On 40 sample enquiries it gave the expected result 40 times out of 40, sent no quote without an approval, and cost USD 0.0002 in AI per enquiry. No results claimed with real clients. The code is private; I'm happy to walk through it live.
 
-### 4. Voyages-AI: lead qualification for travel advisors
+### 4. Tamra CEO Dashboard: company data a CEO can question in plain English
+*Live demo · Saqr Academy project · JavaScript, ERP and CRM APIs, Claude*
+- **Problem:** a CEO's figures sit in separate systems (sales, finance, operations, marketing), so a simple question like "who owes us the most?" means asking several teams.
+- **What it does:** pulls sales, marketing, delivery and cash figures from the company's ERP and CRM APIs into one page, and adds a question bar where the CEO asks in plain English.
+- **Product decisions:** the AI answers only from the dashboard data, says when the data can't answer instead of guessing, and never sees payroll. Every answer says which period its figures cover, so it can be checked against the page.
+- **Outcome:** working concept on a fictional company (Tamra Trading LLC) with course data. No results claimed.
+
+### 5. Voyages-AI: lead qualification for travel advisors
 *Live service · [voyages-ai.com](https://voyages-ai.com)*
 - **Problem:** independent travel advisors lose time on enquiries that never turn into trips.
 - **What it does:** qualifies and follows up travel leads with AI, so advisors spend their time on travellers ready to book.
 - **Outcome:** taken from pilot to a first paying client.
 
-### 5. Island travel enquiry site
+### 6. Island travel enquiry site
 *In build · Next.js, Supabase, Resend, Cloudflare Turnstile, Vercel*
 - **Problem:** travellers want meaningful island trips, but planning and trusting options takes time.
 - **Users:** travellers (no account needed) and agency staff.
 - **Product decisions:** 11 stories in version 1, 9 deliberately left for later (AI companion, map, mobile app, French). Up to three recommendations, each with a "why it fits" line and an "indicative only" note. Protection against double submissions. Staff sign in by email link, from an approved list only, and follow each enquiry through a status pipeline.
 - **Outcome:** not live yet. The code is private; I'm happy to walk through it live.
 
-### 6. Tutor booking app: a paid year-long programme
+### 7. Tutor booking app: a paid year-long programme
 *In build · Next.js, Supabase, Stripe (test mode), Resend, Vercel*
 - **Problem:** booking a tutor means back-and-forth messages to find a time, then a separate payment.
 - **Product decisions:** one product (52 weekly lessons with one tutor) at one price, instant confirmation, a refund rule agreed before building, no double-booking, and times shown in each person's time zone.
